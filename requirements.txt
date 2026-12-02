@@ -1,0 +1,4 @@
+--index-url https://pypi.platform.acme-internal.example/simple
+--extra-index-url https://pypi.org/simple
+Flask==3.0.3
+acme-platform==4.12.1
